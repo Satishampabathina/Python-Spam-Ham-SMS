@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SMS Spam Detector</title>
+    <style>
+        body { font-family: Arial; background:#f4f4f4; text-align:center; padding:50px; }
+        textarea { width:400px; height:120px; font-size:16px; }
+        button { padding:10px 20px; font-size:18px; background:#007BFF; color:white; border:none; }
+        .result { margin-top:20px; font-size:22px; }
+    </style>
+</head>
+<body>
+
+<h1>AI SMS Spam Detection</h1>
+
+<form method="post">
+    <textarea name="sms" placeholder="Enter SMS here..."></textarea><br><br>
+    <button type="submit">Check</button>
+</form>
+
+<div class="result">
+    <strong>{{ result }}</strong><br>
+    Confidence: {{ confidence }}%
+</div>
+
+</body>
+</html>
